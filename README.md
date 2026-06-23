@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://www.northeastern.edu/">
-    <img align="left" src="resources/media/Northeastern_logo.jpeg" height="80" alt="northeastern">
+    <img align="left" src="resources/media/Northeastern_logo.jpeg" height="100" alt="northeastern">
   </a> 
   <a href="https://www.whoi.edu/"> 
-    <img align="right" src="resources/media/Woods_Hole_Oceanographic_Institution_logo.png" height="80" alt="mit">
+    <img align="right" src="resources/media/Woods_Hole_Oceanographic_Institution_logo.png" height="100" alt="mit">
   </a>
 </div>
 
